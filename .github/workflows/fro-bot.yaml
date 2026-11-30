@@ -417,7 +417,7 @@ jobs:
           } >> "$GITHUB_OUTPUT"
 
       - name: Run Fro Bot
-        uses: fro-bot/agent@7829d56a86364dc205b2263095cf6847548e7e42 # v0.156.1
+        uses: fro-bot/agent@1a2469535ec110391707ad664774b85b6cc7b0bb # v0.157.1
         env:
           OPENCODE_PROMPT_ARTIFACT: 'true'
           PROMPT: ${{ steps.resolve.outputs.prompt }}
