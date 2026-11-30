@@ -652,8 +652,8 @@ importers:
   scripts:
     dependencies:
       '@changesets/parse':
-        specifier: 1.0.0
-        version: 1.0.0
+        specifier: 1.1.0
+        version: 1.1.0
       consola:
         specifier: 3.4.2
         version: 3.4.2
@@ -1059,10 +1059,6 @@ packages:
 
   '@changesets/git@4.0.2':
     resolution: {integrity: sha512-xvmmbY4+qI3VnbBKbMEUECpiIKN6DL1HSDRQgTpm/yyZIuqDrhktSAWfdFwIitPD5psTZG44tNxNUnebkqjIOw==}
-    engines: {node: ^22.11 || ^24 || >=26}
-
-  '@changesets/parse@1.0.0':
-    resolution: {integrity: sha512-P0iaMb9p9CRYZiTgAllEIF9AUMQHIy1G72tKlcIqJp61icZSsKQNiOPdxAMZG8m/DvZwt/oz5xEbTpike//dWg==}
     engines: {node: ^22.11 || ^24 || >=26}
 
   '@changesets/parse@1.1.0':
@@ -7739,11 +7735,6 @@ snapshots:
       '@manypkg/get-packages': 3.1.0
       picomatch: 4.0.7
       tinyexec: 1.3.1
-
-  '@changesets/parse@1.0.0':
-    dependencies:
-      '@changesets/types': 7.1.0
-      yaml: 2.9.1
 
   '@changesets/parse@1.1.0':
     dependencies:
