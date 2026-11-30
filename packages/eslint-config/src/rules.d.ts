@@ -14280,6 +14280,7 @@ type NodeDependenciesCompatEngines = []|[{
   deep?: boolean
   devDependencies?: boolean
   comparisonType?: ("normal" | "major")
+  allows?: string[]
 }]
 // ----- node-dependencies/no-deprecated -----
 type NodeDependenciesNoDeprecated = []|[{
@@ -14303,6 +14304,7 @@ type NodeDependenciesValidEngines = []|[{
   deep?: boolean
   devDependencies?: boolean
   comparisonType?: ("normal" | "major")
+  allows?: string[]
 }]
 // ----- node/callback-return -----
 type NodeCallbackReturn = []|[string[]]
