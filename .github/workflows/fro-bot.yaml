@@ -431,5 +431,6 @@ jobs:
           # Omitted or auto resolves to working-dir for schedule/workflow_dispatch, which discards fixes.
           output-mode: ${{ steps.resolve.outputs.mode == 'autoheal' && 'branch-pr' || 'auto' }}
           opencode-config: ${{ secrets.OPENCODE_CONFIG }}
+          systematic-config: ${{ vars.FRO_BOT_SYSTEMATIC_CONFIG }}
           prompt: ${{ env.PROMPT }}
           timeout: 0
