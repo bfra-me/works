@@ -58,7 +58,7 @@
     "eta": "4.6.1",
     "giget": "3.3.1",
     "glob": "14.0.7",
-    "openai": "7.70.0",
+    "openai": "7.71.0",
     "package-manager-detector": "1.10.0"
   },
   "devDependencies": {
