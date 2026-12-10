@@ -1,5 +1,49 @@
 # @bfra.me/eslint-config
 
+## 0.54.2
+
+### Patch Changes
+
+- Updated dependency `package-manager-detector` to `1.10.0`. ([#5703](https://github.com/bfra-me/works/pull/5703))
+
+- Updated dependency `eslint-plugin-yml` to `3.10.1`. ([#5659](https://github.com/bfra-me/works/pull/5659))
+
+- Updated dependency `eslint-config-prettier` to `10.1.9`. ([#5658](https://github.com/bfra-me/works/pull/5658))
+
+- Updated dependency `eslint-plugin-astro` to `3.2.2`. ([#5642](https://github.com/bfra-me/works/pull/5642))
+
+- Updated dependency `@next/eslint-plugin-next` to `16.5.0`. ([#5730](https://github.com/bfra-me/works/pull/5730))
+
+- Updated dependency `eslint-plugin-astro` to `3.2.3`. ([#5681](https://github.com/bfra-me/works/pull/5681))
+
+- Updated dependency `@eslint-react/eslint-plugin` to `5.30.7`. ([#5674](https://github.com/bfra-me/works/pull/5674))
+
+- Updated dependency `typescript-eslint` to `8.74.0`. ([#5618](https://github.com/bfra-me/works/pull/5618))
+  Updated dependency `@typescript-eslint/types` to `8.74.0`.
+- Updated dependency `eslint-plugin-erasable-syntax-only` to `0.7.3`. ([#5622](https://github.com/bfra-me/works/pull/5622))
+
+- Updated dependency `eslint-plugin-node-dependencies` to `2.4.0`. ([#5660](https://github.com/bfra-me/works/pull/5660))
+
+- Updated dependency `eslint-plugin-import-x` to `4.19.0`. ([#5749](https://github.com/bfra-me/works/pull/5749))
+
+- Updated dependency `globals` to `17.15.0`. ([#5717](https://github.com/bfra-me/works/pull/5717))
+
+- Updated dependency `typescript-eslint` to `8.73.0`. ([#5568](https://github.com/bfra-me/works/pull/5568))
+  Updated dependency `@typescript-eslint/types` to `8.73.0`.
+- Updated dependency `eslint-plugin-n` to `18.6.0`. ([#5632](https://github.com/bfra-me/works/pull/5632))
+
+- Updated dependency `@eslint-react/eslint-plugin` to `5.30.4`. ([#5572](https://github.com/bfra-me/works/pull/5572))
+
+- Updated dependency `@eslint-react/eslint-plugin` to `5.30.5`. ([#5584](https://github.com/bfra-me/works/pull/5584))
+
+- Updated dependency `eslint` to `10.16.0`. ([#5664](https://github.com/bfra-me/works/pull/5664))
+
+- Updated dependency `@eslint-react/eslint-plugin` to `5.30.8`. ([#5729](https://github.com/bfra-me/works/pull/5729))
+
+- Updated dependency `@eslint-react/eslint-plugin` to `5.30.6`. ([#5603](https://github.com/bfra-me/works/pull/5603))
+
+- Updated dependency `eslint-plugin-toml` to `1.5.1`. ([#5683](https://github.com/bfra-me/works/pull/5683))
+
 ## 0.54.1
 
 ### Patch Changes
