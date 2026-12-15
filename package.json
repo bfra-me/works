@@ -69,7 +69,7 @@
     "debug": false
   },
   "devDependencies": {
-    "@changesets/cli": "3.1.0",
+    "@changesets/cli": "3.2.0",
     "@eslint/config-inspector": "3.5.0",
     "@manypkg/cli": "0.25.1",
     "@microsoft/api-extractor": "7.61.0",
