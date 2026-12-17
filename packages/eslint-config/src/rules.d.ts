@@ -11006,6 +11006,8 @@ type TypescriptEslintStrictBooleanExpressions = []|[{
   
   allowAny?: boolean
   
+  allowEnum?: boolean
+  
   allowNullableBoolean?: boolean
   
   allowNullableEnum?: boolean
