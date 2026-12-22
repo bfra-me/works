@@ -1,5 +1,13 @@
 # @bfra.me/prettier-config
 
+## 0.16.15
+
+### Patch Changes
+
+- Updated dependency `prettier` to `3.10.2`. ([#5737](https://github.com/bfra-me/works/pull/5737))
+
+- Updated dependency `prettier` to `3.10.3`. ([#5837](https://github.com/bfra-me/works/pull/5837))
+
 ## 0.16.14
 
 ### Patch Changes
