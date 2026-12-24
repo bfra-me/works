@@ -1752,6 +1752,11 @@ export interface Rules {
    */
   '@typescript-eslint/no-unsafe-member-access'?: Linter.RuleEntry<TypescriptEslintNoUnsafeMemberAccess>
   /**
+   * Disallow arithmetic, bitwise, and relational operations on a value with type `any`
+   * @see https://typescript-eslint.io/rules/no-unsafe-operand/
+   */
+  '@typescript-eslint/no-unsafe-operand'?: Linter.RuleEntry<[]>
+  /**
    * Disallow returning a value with type `any` from a function
    * @see https://typescript-eslint.io/rules/no-unsafe-return/
    */
@@ -1766,6 +1771,11 @@ export interface Rules {
    * @see https://typescript-eslint.io/rules/no-unsafe-unary-minus/
    */
   '@typescript-eslint/no-unsafe-unary-minus'?: Linter.RuleEntry<[]>
+  /**
+   * Disallow members of inline object types that are never destructured
+   * @see https://typescript-eslint.io/rules/no-unused-destructure-type-properties/
+   */
+  '@typescript-eslint/no-unused-destructure-type-properties'?: Linter.RuleEntry<[]>
   /**
    * Disallow unused expressions
    * @see https://typescript-eslint.io/rules/no-unused-expressions/
