@@ -19798,7 +19798,7 @@ type PnpmJsonValidCatalog = []|[{
   
   enforceNoConflict?: boolean
   
-  fields?: unknown[]
+  fields?: string[]
 }]
 // ----- pnpm/yaml-enforce-settings -----
 type PnpmYamlEnforceSettings = []|[{
@@ -19809,7 +19809,11 @@ type PnpmYamlEnforceSettings = []|[{
     [k: string]: unknown | undefined
   }
   
-  requiredFields?: string[]
+  requiredFields?: ({
+    [k: string]: unknown | undefined
+  } | (string | {
+    [k: string]: unknown | undefined
+  })[])
   
   forbiddenFields?: string[]
 }]
