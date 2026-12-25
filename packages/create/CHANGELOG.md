@@ -1,5 +1,67 @@
 # @bfra.me/create
 
+## 0.8.5
+
+### Patch Changes
+
+- Updated dependency `package-manager-detector` to `1.10.0`. ([#5703](https://github.com/bfra-me/works/pull/5703))
+
+- Updated dependency `openai` to `7.68.0`. ([#5722](https://github.com/bfra-me/works/pull/5722))
+
+- Updated dependency `openai` to `7.66.0`. ([#5702](https://github.com/bfra-me/works/pull/5702))
+
+- Updated dependency `openai` to `7.64.0`. ([#5627](https://github.com/bfra-me/works/pull/5627))
+
+- Updated dependency `openai` to `7.61.0`. ([#5587](https://github.com/bfra-me/works/pull/5587))
+
+- Updated dependency `openai` to `7.80.0`. ([#5886](https://github.com/bfra-me/works/pull/5886))
+
+- Updated dependency `openai` to `7.65.0`. ([#5644](https://github.com/bfra-me/works/pull/5644))
+
+- Updated dependency `openai` to `7.77.0`. ([#5863](https://github.com/bfra-me/works/pull/5863))
+
+- Updated dependency `openai` to `7.70.0`. ([#5754](https://github.com/bfra-me/works/pull/5754))
+
+- Updated dependency `openai` to `7.81.0`. ([#5916](https://github.com/bfra-me/works/pull/5916))
+
+- Updated dependency `openai` to `7.63.0`. ([#5617](https://github.com/bfra-me/works/pull/5617))
+
+- Updated dependency `giget` to `3.3.2`. ([#5806](https://github.com/bfra-me/works/pull/5806))
+
+- Updated dependency `openai` to `7.60.0`. ([#5581](https://github.com/bfra-me/works/pull/5581))
+
+- Updated dependency `cac` to `7.1.1`. ([#5596](https://github.com/bfra-me/works/pull/5596))
+
+- Updated dependency `openai` to `7.74.1`. ([#5845](https://github.com/bfra-me/works/pull/5845))
+
+- Updated dependency `openai` to `7.59.0`. ([#5575](https://github.com/bfra-me/works/pull/5575))
+
+- Updated dependency `openai` to `7.69.0`. ([#5738](https://github.com/bfra-me/works/pull/5738))
+
+- Updated dependency `openai` to `7.72.0`. ([#5787](https://github.com/bfra-me/works/pull/5787))
+
+- Updated dependency `openai` to `7.76.0`. ([#5859](https://github.com/bfra-me/works/pull/5859))
+
+- Updated dependency `openai` to `7.73.0`. ([#5811](https://github.com/bfra-me/works/pull/5811))
+
+- Updated dependency `openai` to `7.75.0`. ([#5854](https://github.com/bfra-me/works/pull/5854))
+
+- Updated dependency `glob` to `14.0.8`. ([#5769](https://github.com/bfra-me/works/pull/5769))
+
+- Updated dependency `openai` to `7.62.0`. ([#5590](https://github.com/bfra-me/works/pull/5590))
+
+- Updated dependency `glob` to `14.0.7`. ([#5687](https://github.com/bfra-me/works/pull/5687))
+
+- Updated dependency `eta` to `4.6.1`. ([#5698](https://github.com/bfra-me/works/pull/5698))
+
+- Updated dependency `openai` to `7.74.0`. ([#5819](https://github.com/bfra-me/works/pull/5819))
+
+- Updated dependency `openai` to `7.79.0`. ([#5877](https://github.com/bfra-me/works/pull/5877))
+
+- Updated dependency `glob` to `14.0.9`. ([#5781](https://github.com/bfra-me/works/pull/5781))
+
+- Updated dependency `openai` to `7.71.0`. ([#5758](https://github.com/bfra-me/works/pull/5758))
+
 ## 0.8.4
 
 ### Patch Changes
