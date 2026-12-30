@@ -57,7 +57,7 @@
     "dotenv": "18.0.10",
     "eta": "4.6.2",
     "giget": "3.3.2",
-    "glob": "14.0.9",
+    "glob": "15.0.5",
     "openai": "7.82.1",
     "package-manager-detector": "1.10.0"
   },
