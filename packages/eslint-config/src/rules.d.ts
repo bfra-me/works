@@ -1575,6 +1575,11 @@ export interface Rules {
    */
   '@typescript-eslint/no-meaningless-void-operator'?: Linter.RuleEntry<TypescriptEslintNoMeaninglessVoidOperator>
   /**
+   * Disallow return type annotations containing types not required by returned expressions
+   * @see https://typescript-eslint.io/rules/no-misleading-return-type/
+   */
+  '@typescript-eslint/no-misleading-return-type'?: Linter.RuleEntry<[]>
+  /**
    * Enforce valid definition of `new` and `constructor`
    * @see https://typescript-eslint.io/rules/no-misused-new/
    */
@@ -1682,6 +1687,11 @@ export interface Rules {
    */
   '@typescript-eslint/no-unnecessary-template-expression'?: Linter.RuleEntry<[]>
   /**
+   * Disallow type annotations that are the same as the type TypeScript would infer
+   * @see https://typescript-eslint.io/rules/no-unnecessary-type-annotations/
+   */
+  '@typescript-eslint/no-unnecessary-type-annotations'?: Linter.RuleEntry<[]>
+  /**
    * Disallow type arguments that are equal to the default
    * @see https://typescript-eslint.io/rules/no-unnecessary-type-arguments/
    */
@@ -1751,6 +1761,11 @@ export interface Rules {
    * @see https://typescript-eslint.io/rules/no-unsafe-member-access/
    */
   '@typescript-eslint/no-unsafe-member-access'?: Linter.RuleEntry<TypescriptEslintNoUnsafeMemberAccess>
+  /**
+   * Disallow using a value with type `never`
+   * @see https://typescript-eslint.io/rules/no-unsafe-never/
+   */
+  '@typescript-eslint/no-unsafe-never'?: Linter.RuleEntry<[]>
   /**
    * Disallow arithmetic, bitwise, and relational operations on a value with type `any`
    * @see https://typescript-eslint.io/rules/no-unsafe-operand/
@@ -1842,6 +1857,11 @@ export interface Rules {
    * @see https://typescript-eslint.io/rules/prefer-as-const/
    */
   '@typescript-eslint/prefer-as-const'?: Linter.RuleEntry<[]>
+  /**
+   * Enforce using `.at()` with a negative index over subtracting from `.length`
+   * @see https://typescript-eslint.io/rules/prefer-at/
+   */
+  '@typescript-eslint/prefer-at'?: Linter.RuleEntry<TypescriptEslintPreferAt>
   /**
    * Require destructuring from arrays and/or objects
    * @see https://typescript-eslint.io/rules/prefer-destructuring/
@@ -1953,6 +1973,16 @@ export interface Rules {
    * @see https://typescript-eslint.io/rules/require-await/
    */
   '@typescript-eslint/require-await'?: Linter.RuleEntry<[]>
+  /**
+   * Require exporting types that are used in exports
+   * @see https://typescript-eslint.io/rules/require-types-exports/
+   */
+  '@typescript-eslint/require-types-exports'?: Linter.RuleEntry<[]>
+  /**
+   * Disallow using `<`, `<=`, `>`, and `>=` on objects that do not define how to convert to a primitive
+   * @see https://typescript-eslint.io/rules/restrict-comparison-operands/
+   */
+  '@typescript-eslint/restrict-comparison-operands'?: Linter.RuleEntry<[]>
   /**
    * Require both operands of addition to be the same type and be `bigint`, `number`, or `string`
    * @see https://typescript-eslint.io/rules/restrict-plus-operands/
@@ -10394,13 +10424,16 @@ type TypescriptEslintNoDeprecated = []|[{
   
   allow?: (string | {
     from: "file"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     path?: string
   } | {
     from: "lib"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
   } | {
     from: "package"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     package: string
   })[]
@@ -10454,26 +10487,32 @@ type TypescriptEslintNoFloatingPromises = []|[{
   
   allowForKnownSafeCalls?: (string | {
     from: "file"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     path?: string
   } | {
     from: "lib"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
   } | {
     from: "package"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     package: string
   })[]
   
   allowForKnownSafePromises?: (string | {
     from: "file"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     path?: string
   } | {
     from: "lib"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
   } | {
     from: "package"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     package: string
   })[]
@@ -10554,13 +10593,16 @@ type TypescriptEslintNoMisusedSpread = []|[{
   
   allow?: (string | {
     from: "file"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     path?: string
   } | {
     from: "lib"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
   } | {
     from: "package"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     package: string
   })[]
@@ -10774,13 +10816,16 @@ type TypescriptEslintOnlyThrowError = []|[{
   
   allow?: (string | {
     from: "file"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     path?: string
   } | {
     from: "lib"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
   } | {
     from: "package"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     package: string
   })[]
@@ -10797,6 +10842,11 @@ type TypescriptEslintParameterProperties = []|[{
   allow?: ("readonly" | "private" | "protected" | "public" | "private readonly" | "protected readonly" | "public readonly")[]
   
   prefer?: ("class-property" | "parameter-property")
+}]
+// ----- @typescript-eslint/prefer-at -----
+type TypescriptEslintPreferAt = []|[{
+  
+  ignoreSideEffects?: boolean
 }]
 // ----- @typescript-eslint/prefer-destructuring -----
 type TypescriptEslintPreferDestructuring = []|[({
@@ -10871,6 +10921,8 @@ type TypescriptEslintPreferOptionalChain = []|[{
   
   checkBoolean?: boolean
   
+  checkIfStatements?: boolean
+  
   checkNumber?: boolean
   
   checkString?: boolean
@@ -10884,13 +10936,16 @@ type TypescriptEslintPreferPromiseRejectErrors = []|[{
   
   allow?: (string | {
     from: "file"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     path?: string
   } | {
     from: "lib"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
   } | {
     from: "package"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     package: string
   })[]
@@ -10911,13 +10966,16 @@ type TypescriptEslintPreferReadonlyParameterTypes = []|[{
   
   allow?: (string | {
     from: "file"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     path?: string
   } | {
     from: "lib"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
   } | {
     from: "package"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     package: string
   })[]
@@ -10987,13 +11045,16 @@ type TypescriptEslintRestrictTemplateExpressions = []|[{
   
   allow?: (string | {
     from: "file"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     path?: string
   } | {
     from: "lib"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
   } | {
     from: "package"
+    includeDerived?: boolean
     name: (string | [string, ...(string)[]])
     package: string
   })[]
@@ -11080,6 +11141,8 @@ type TypescriptEslintTypedef = []|[{
 }]
 // ----- @typescript-eslint/unbound-method -----
 type TypescriptEslintUnboundMethod = []|[{
+  
+  checkImplementations?: boolean
   
   ignoreStatic?: boolean
 }]
@@ -21106,6 +21169,8 @@ type VitestRequireTopLevelDescribe = []|[{
 }]
 // ----- vitest/unbound-method -----
 type VitestUnboundMethod = []|[{
+  
+  checkImplementations?: boolean
   
   ignoreStatic?: boolean
 }]
