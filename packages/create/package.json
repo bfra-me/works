@@ -59,7 +59,7 @@
     "giget": "3.3.2",
     "glob": "15.0.18",
     "openai": "7.82.1",
-    "package-manager-detector": "1.10.0"
+    "package-manager-detector": "1.11.0"
   },
   "devDependencies": {
     "@bfra.me/works": "workspace:*",
