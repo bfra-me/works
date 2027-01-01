@@ -1,5 +1,11 @@
 # @bfra.me/tsconfig
 
+## 0.13.3
+
+### Patch Changes
+
+- Updated dependency `ajv` to `8.21.0`. ([#5936](https://github.com/bfra-me/works/pull/5936))
+
 ## 0.13.2
 
 ### Patch Changes
