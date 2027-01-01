@@ -89,7 +89,7 @@
     "publint": "0.3.25",
     "rimraf": "6.1.7",
     "tsup": "8.5.1",
-    "tsx": "4.23.16",
+    "tsx": "4.23.18",
     "type-coverage": "2.32.0",
     "type-fest": "5.10.0",
     "typescript": "6.0.3",
