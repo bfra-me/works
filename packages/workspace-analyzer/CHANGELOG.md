@@ -1,5 +1,12 @@
 # @bfra.me/workspace-analyzer
 
+## 0.2.15
+
+### Patch Changes
+
+- Updated dependencies [[`4ac0030`](https://github.com/bfra-me/works/commit/4ac003024ecc5abc0968dae51059fd96a16a1bf9), [`c9c7771`](https://github.com/bfra-me/works/commit/c9c7771463af533dfe9f11a4783957587d31b920)]:
+  - @bfra.me/doc-sync@0.1.16
+
 ## 0.2.14
 
 ### Patch Changes
