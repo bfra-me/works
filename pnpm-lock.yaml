@@ -355,8 +355,8 @@ importers:
         specifier: 3.3.2
         version: 3.3.2
       glob:
-        specifier: 15.0.19
-        version: 15.0.19
+        specifier: 15.0.20
+        version: 15.0.20
       openai:
         specifier: 7.82.1
         version: 7.82.1(undici@8.13.1)(ws@8.23.4)(zod@4.6.7)
@@ -4445,8 +4445,8 @@ packages:
     peerDependencies:
       tslib: '2'
 
-  glob@15.0.19:
-    resolution: {integrity: sha512-klfcn3NaIa3/5dgz/1N6tNPZM9MmJEM0i/zTgX1LELogMMDRN8vbWdeuJ8Z6kg2wrQHZ93nTOwvkTqciLPfuPw==}
+  glob@15.0.20:
+    resolution: {integrity: sha512-zbhDoU5polLwHCs+HMtGxj9JmcOtIu/hZu1nJ2l5HPpG/63m5/RN+hxbbrkQ482YYTgcOLiU0XL8tTuHACVrzQ==}
     engines: {node: 20 || >=22}
 
   globals@14.0.0:
@@ -11465,7 +11465,7 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  glob@15.0.19:
+  glob@15.0.20:
     dependencies:
       minimatch: 11.0.31
       path-scurry: 4.1.8
@@ -13407,7 +13407,7 @@ snapshots:
 
   rimraf@6.1.7:
     dependencies:
-      glob: 15.0.19
+      glob: 15.0.20
       package-json-from-dist: 1.0.1
 
   rolldown@1.4.0:
