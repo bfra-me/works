@@ -75,7 +75,7 @@
     "@microsoft/api-extractor": "7.61.2",
     "@svitejs/changesets-changelog-github-compact": "1.2.0",
     "@types/fs-extra": "11.0.4",
-    "@types/node": "24.19.2",
+    "@types/node": "24.19.5",
     "@vitest/coverage-v8": "5.1.2",
     "eslint": "10.17.0",
     "execa": "10.2.1",
