@@ -4,6 +4,8 @@ Use these as inputs to the `workflow_dispatch` prompt. Each example includes the
 
 The supported dispatch modes are `review` and `autoheal`. In `autoheal` mode (the default), a prompt replaces the built-in daily prompt, including its report and guardrail instructions, and changes are delivered as a branch and a pull request; `review` mode ignores the prompt. Autoheal may update eligible existing PR branches or open focused PRs; unsafe or non-minimal work is reported for human attention.
 
+A custom prompt runs on its own. It does not inherit the built-in prompt's boundaries, such as trusted authors, Renovate's ownership of routine updates or the autohealing report, so put the ones you need in the prompt. The expected outcomes below assume the prompt does.
+
 ## PR Failure Analysis
 
 - **Prompt**: `Analyze failing CI in @bfra.me/create: diagnose logs, identify the smallest safe fix, run pnpm validate, and deliver the fix if the PR is trusted.`
