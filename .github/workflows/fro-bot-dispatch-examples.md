@@ -2,7 +2,7 @@
 
 Use these as inputs to the `workflow_dispatch` prompt. Each example includes the intent and expected outcome. Adjust scope and package names as needed.
 
-The supported dispatch modes are `review` and `autoheal`. Autoheal may update eligible existing PR branches or open focused PRs; unsafe or non-minimal work is reported for human attention.
+The supported dispatch modes are `review` and `autoheal`. In `autoheal` mode (the default), a prompt replaces the built-in daily prompt, including its report and guardrail instructions, and changes are delivered as a branch and a pull request; `review` mode ignores the prompt. Autoheal may update eligible existing PR branches or open focused PRs; unsafe or non-minimal work is reported for human attention.
 
 ## PR Failure Analysis
 

@@ -25,7 +25,7 @@ on:
         default: autoheal
         required: false
       prompt:
-        description: Custom prompt for review mode
+        description: Custom prompt; replaces the autoheal prompt. Ignored in review mode.
         required: false
         default: ''
   workflow_call:
@@ -378,6 +378,9 @@ jobs:
         env:
           INPUT_MODE: ${{ github.event.inputs.mode || '' }}
           INPUT_PROMPT: ${{ inputs.prompt || github.event.inputs.prompt || '' }}
+          # A dispatched prompt replaces the autoheal prompt. `inputs.mode` is empty for workflow_call.
+          DISPATCHED_PROMPT: >-
+            ${{ github.event_name == 'workflow_dispatch' && inputs.mode == 'autoheal' && inputs.prompt || '' }}
           PR_REVIEW_PROMPT: ${{ env.PR_REVIEW_PROMPT }}
           AUTOHEAL_PROMPT: ${{ env.AUTOHEAL_PROMPT }}
         run: |
@@ -396,7 +399,7 @@ jobs:
               prompt="$PR_REVIEW_PROMPT"
               ;;
             autoheal)
-              prompt="$AUTOHEAL_PROMPT"
+              prompt="${DISPATCHED_PROMPT:-$AUTOHEAL_PROMPT}"
               ;;
             interactive)
               prompt="$INPUT_PROMPT"
